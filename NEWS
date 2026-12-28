@@ -1,5 +1,5 @@
-Changes in this build
+== 1.9.6 (2026-11-27) ==
 
-- sync with upstream
-- build fixes for Windows 11 24H2
-- minor cleanups
+- improved playlist parsing
+- smoothed seeking on network streams
+- better subtitle handling

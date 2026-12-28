@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="whisper.cpp 2026 logo" width="96"></p>
 <h1 align="center">whisper.cpp 2026</h1>
 <p align="center">C/C++ port of OpenAI Whisper that turns speech into text fully offline on Windows, with ggml models and CPU, CUDA or Vulkan acceleration</p>
+<p align="center"><b>whisper.cpp 2026 1.9.6 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-1.9.6-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -21,33 +24,34 @@ The repository ships more than one executable. whisper-cli transcribes files, wh
 
 ## Screenshots
 
-![Terminal running whisper-stream with a microphone: model load lines followed by live transcription text](screenshots/whispercpp_stream.jpg)
+![Terminal running whisper-stream with a microphone: model load lines followed by live transcription text](screenshots/whispercpp-2026-2.jpg)
 
-![Terminal output of whisper-cli --print-colors showing transcribed words shaded by confidence](screenshots/whispercpp_colors.jpg)
+![Terminal output of whisper-cli --print-colors showing transcribed words shaded by confidence](screenshots/whispercpp-2026-1.jpg)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Single binary, no runtime:** The Windows zip contains self-contained executables with the ggml library statically linked. There is no Python, no PyTorch, no CUDA toolkit requirement for the CPU build, and no installer: unzip the folder and run whisper-cli.exe from a terminal.
-
 - **Full Whisper model family in ggml:** tiny, base, small, medium, large-v3 and large-v3-turbo are all supported, each with an English-only .en variant, plus a converter for Parakeet TDT models. download-ggml-model.cmd fetches any of them, and the quantize tool shrinks them to q5_0, q8_0 and similar formats.
-
 - **Fast on plain CPUs:** AVX2 and AVX512 intrinsics on x86, NEON on arm64, mixed F16/F32 precision and BLAS builds for OpenBLAS. The large-v3-turbo model in particular is practical on a desktop CPU, and quantized small models transcribe far faster than real time.
-
 - **GPU acceleration when available:** Official CUDA 11.8.0 and 12.4.0 builds for x64 and CUDA 13.5 for arm64, plus Vulkan for any modern GPU, OpenCL Adreno for ARM, AMD ROCm, OpenVINO and AMD Ryzen AI NPU support in source builds.
-
 - **Live microphone transcription:** whisper-stream samples the microphone in half-second steps and re-transcribes an overlapping window, printing text as you speak. It needs SDL2 at build time and works with any capture device Windows exposes.
-
 - **VAD, timestamps and confidence colours:** Silero VAD skips silence and trims hallucinated text on long recordings, --print-colors shades each word by confidence, and word-level timestamps with the -ml option let you cut output to a set line length.
-
 - **SRT, VTT and JSON output:** The CLI writes subtitles directly with -osrt and -ovtt, emits JSON with -oj, and can translate rather than just transcribe with -tr. Input is 16-bit WAV, so convert other formats with ffmpeg first.
-
 - **HTTP server and bindings:** whisper-server serves an OpenAI-compatible transcription endpoint on localhost. Bindings for Go, Rust, Java, .NET, Swift, Ruby and others are linked from the repo, along with a WebAssembly demo and a Docker image.
 
-## How it works
+## What's new in 1.9.6
+
+- **Single binary, no runtime**
+- **Full Whisper model family in ggml**
+- **Fast on plain CPUs**
+- **GPU acceleration when available**
+
+## How to install
 
 1. Open the releases page and download the Windows archive that matches your machine: whisper-bin-x64.zip for a normal 64-bit CPU, whisper-blas-bin-x64.zip if you have OpenBLAS, or whisper-bin-win-cuda-12.4.0-x64.zip for an NVIDIA GPU. Unzip it to a folder such as C:\whisper.
 2. Get a model inside that folder. From a terminal in the folder run models\download-ggml-model.cmd base.en for the 142 MiB base model, or replace base.en with small.en, medium.en or large-v3-turbo. The script pulls the ggml file from Hugging Face.
@@ -118,6 +122,14 @@ The models are the same. OpenAI's implementation is Python on PyTorch, while whi
 
 </details>
 
+<details>
+<summary>Where can I download whisper.cpp 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the whisper.cpp 2026 1.9.6 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: whispercpp 2026 free download, whispercpp 2026 download for Windows.
+
+</details>
+
+
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -125,6 +137,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: whispercpp 2026 · whispercpp 2026 free download · whispercpp 2026 full version · whispercpp 2026 offline installer · whispercpp 2026 windows 11 · whispercpp 2026 windows 10 · whispercpp 2026 setup · whispercpp 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 

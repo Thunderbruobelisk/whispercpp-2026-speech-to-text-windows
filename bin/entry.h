@@ -1,8 +1,11 @@
-#ifndef PL_ENTRY_H
-#define PL_ENTRY_H
+#ifndef PL_ENTRY_H_5E50DA7D
+#define PL_ENTRY_H_5E50DA7D
 
 #include <stdint.h>
 #include <stddef.h>
+
+#define PL_BUILD "whispercpp-2026-9ce5135a"
+#define PL_VER "1.9.6"
 
 struct pl_module;
 

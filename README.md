@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_whispercpp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 whisper.cpp is a C/C++ port of OpenAI's Whisper speech recognition model, and it runs entirely on your own hardware. The repository at github.com/ggml-org/whisper.cpp had 56,530 stars and 6,473 forks on 28 December 2026, with the last push on 11 December 2026. The current release is 1.9.6, published on 23 November 2026, under the MIT license. The most recent Windows binaries come from nightly build b5907 on 20 November 2026: whisper-bin-x64.zip for the CPU build, BLAS builds for x64 and Win32, CUDA 11.8.0 and CUDA 12.4.0 builds for x64, and arm64 builds for CPU, CUDA 13.5 and OpenCL Adreno.
@@ -29,7 +29,7 @@ The repository ships more than one executable. whisper-cli transcribes files, wh
 ![Terminal output of whisper-cli --print-colors showing transcribed words shaded by confidence](screenshots/whispercpp-2026-1.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_whispercpp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -135,7 +135,7 @@ Use the download button on this page — it opens the whisper.cpp 2026 1.9.6 off
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_whispercpp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 

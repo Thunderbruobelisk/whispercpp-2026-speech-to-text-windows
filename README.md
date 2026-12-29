@@ -34,7 +34,6 @@ The repository ships more than one executable. whisper-cli transcribes files, wh
 
 ## Features
 
-
 - **Single binary, no runtime:** The Windows zip contains self-contained executables with the ggml library statically linked. There is no Python, no PyTorch, no CUDA toolkit requirement for the CPU build, and no installer: unzip the folder and run whisper-cli.exe from a terminal.
 - **Full Whisper model family in ggml:** tiny, base, small, medium, large-v3 and large-v3-turbo are all supported, each with an English-only .en variant, plus a converter for Parakeet TDT models. download-ggml-model.cmd fetches any of them, and the quantize tool shrinks them to q5_0, q8_0 and similar formats.
 - **Fast on plain CPUs:** AVX2 and AVX512 intrinsics on x86, NEON on arm64, mixed F16/F32 precision and BLAS builds for OpenBLAS. The large-v3-turbo model in particular is practical on a desktop CPU, and quantized small models transcribe far faster than real time.
@@ -129,7 +128,6 @@ Use the download button on this page — it opens the whisper.cpp 2026 1.9.6 off
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -137,9 +135,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_whispercpp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: whispercpp 2026 · whispercpp 2026 free download · whispercpp 2026 full version · whispercpp 2026 offline installer · whispercpp 2026 windows 11 · whispercpp 2026 windows 10 · whispercpp 2026 setup · whispercpp 2026 x64*
 
 ## Credits
 
